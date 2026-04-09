@@ -1,4 +1,4 @@
-# Drone Destekli Ambulans Trafik Temizleme Sistemi
+# Drone Destekli Ambulans Sistemi
 ### Drone-Assisted Ambulance Traffic Clearance System
 
 > TUBITAK 2209-A Universite Ogrencileri Arastirma Projeleri Destekleme Programi
